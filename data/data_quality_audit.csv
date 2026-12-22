@@ -1,0 +1,10 @@
+check,count,treatment
+Raw rows,340249,"340,249 source rows"
+Unique order IDs after deduplication,336547,One row per order_id
+Duplicate rows removed,3702,Repeated order IDs; duplicate copies reconciled after IST normalization
+UTC-stamped raw timestamps,102224,Strings ending in Z; converted to IST by adding 330 minutes
+Test rows removed,917,All test statuses excluded
+Delivered test rows removed,886,Included in test rows removed
+Unique refund rows retained,10005,Separate negative rows linked by base order ID
+Clean delivered orders all weeks,316981,Delivered and non-test after deduplication
+Clean delivered orders since launch,51866,Launch cutoff applied after timezone conversion
